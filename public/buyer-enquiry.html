@@ -389,7 +389,9 @@
     const fallbackLink = document.getElementById("fallback-link");
     const contactUsBtn = document.getElementById("contact-us-btn");
 
-    contactUsBtn.href = `https://wa.me/${whatsappNumber}`;
+    if (contactUsBtn) {
+      contactUsBtn.href = `https://wa.me/${whatsappNumber}`;
+    }
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();
