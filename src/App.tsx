@@ -442,19 +442,26 @@ export function App() {
 
       {/* Header */}
       <header className="app-header">
-        <div className="header-title-group">
-          <div className="header-title-row">
-            <h1>PropertyHub</h1>
+        <div className="header-brand">
+          <img
+            src={`${import.meta.env.BASE_URL}logo.jpg`}
+            alt="Sahasritha Realty logo"
+            className="header-logo"
+          />
+          <div className="header-title-group">
+            <div className="header-title-row">
+              <h1>Sahasritha Realty</h1>
+            </div>
+            <p className="subtitle">
+              Filterable property explorer • {rows.length} total projects
+              {activeTab?.name ? (
+                <>
+                  {' '}
+                  in <strong>{activeTab.name}</strong>
+                </>
+              ) : null}
+            </p>
           </div>
-          <p className="subtitle">
-            Filterable property explorer • {rows.length} total projects
-            {activeTab?.name ? (
-              <>
-                {' '}
-                in <strong>{activeTab.name}</strong>
-              </>
-            ) : null}
-          </p>
         </div>
 
         <div className="header-actions">

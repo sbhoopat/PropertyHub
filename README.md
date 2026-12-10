@@ -1,4 +1,4 @@
-# PropertyHub
+# Sahasritha Realty
 
 A responsive, single-page React + TypeScript application for exploring and filtering real estate project data from Google Sheets across mobile, tablet, and desktop.
 
