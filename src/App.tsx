@@ -8,6 +8,7 @@ import {
   KeyRound,
   Link2,
   LogIn,
+  MessageSquare,
   RefreshCw,
   RotateCcw,
   Search,
@@ -465,6 +466,13 @@ export function App() {
             className="sr-only"
             id="sheet-file-upload"
           />
+          <a
+            href={`${import.meta.env.BASE_URL}buyer-enquiry.html`}
+            className="btn btn-enquiry"
+          >
+            <MessageSquare size={15} aria-hidden="true" />
+            Enquiry
+          </a>
           <button
             type="button"
             className="btn btn-header"

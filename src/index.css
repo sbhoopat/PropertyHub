@@ -208,6 +208,18 @@ body {
   background: rgba(255, 255, 255, 0.25);
 }
 
+.btn-enquiry {
+  background: #16a34a;
+  border-color: #22c55e;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-enquiry:hover:not(:disabled) {
+  background: #15803d;
+  border-color: #16a34a;
+}
+
 .btn-ghost {
   border-color: transparent;
   background: transparent;
